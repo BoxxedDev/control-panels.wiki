@@ -12,7 +12,7 @@
     * `getX()`, `getY()` - returns a number of the panel position of the module (Note: currently only the position of the module it's on, not a global position)
     * `getSizeX()`, `getSizeY()` - returns a number of the size of the module e.g. the size of the switch is 2x3
 ---
-## Extra Functions
+## Extra Functions (totally not the actual module functions)
 * Switch
     * `getState()` - returns a boolean if the switch is on or off
 * Control Lever
