@@ -19,6 +19,7 @@
     * `getValue()` - returns a value between 0-15 of the lever signal
 * Knob
     * `getAngle()` - returns the angle of the knob between 0-360
+    * `getValue()` - returns a value between 0-15 of the mapped angle of the knob
 ---
 ## Example code
 ```lua
