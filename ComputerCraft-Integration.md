@@ -4,7 +4,7 @@
     * `getModules()` - returns a table of all the modules in the network
     * `getModulesOfType(string)` - returns a table of all modules of a certain type in the network, will return empty if none of the type are in the network or type does not exist
     * `getModule(string)` - returns a module if it's in the network, throws an exception if it it's not in the network
-    * `getALlModuleTypes()` - returns a string table all registered module types
+    * `getAllModuleTypes()` - returns a string table all registered module types
 * Base module
     * `getMethods()` - returns a string table of all available methods for this module
     * `getType()` - returns a string of the module type
