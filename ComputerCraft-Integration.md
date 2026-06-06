@@ -20,6 +20,11 @@
 * Knob
     * `getAngle()` - returns the angle of the knob between 0-360
     * `getValue()` - returns a value between 0-15 of the mapped angle of the knob
+* Indicator Bulb
+    * `getState()` - returns a boolean of the current state of the bulb, on or off
+    * `getColor()` - returns a serialized string of the current bulb color
+    * `setState(bool)` - sets the state of the bulb, on or off
+    * `setColor(string)` - sets the color of the bulb
 ---
 ## Example code
 ```lua
@@ -43,6 +48,11 @@ while true do
     for i, v in ipairs(panel.getModulesOfType("control_lever")) do
         monitor.setCursorPos(1, offset)
         monitor.write(string.format("%s : %s", v.getName(), tostring(v.getValue())))
+        offset = offset + 1
+    end
+    for i, v in ipairs(panel.getModulesOfType("indicator_bulb")) do
+        monitor.setCursorPos(1, offset)
+        monitor.write(string.format("%s : %s", v.getName(), tostring(v.getState())))
         offset = offset + 1
     end
     os.sleep(0.01)
