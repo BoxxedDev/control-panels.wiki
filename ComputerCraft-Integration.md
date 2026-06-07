@@ -1,5 +1,5 @@
 ## Base Peripherals and Functions
-* Panel
+* Panel/Cable
     * `getNetwork()` - returns the network Id of the panel
     * `getModules()` - returns a table of all the modules in the network
     * `getModulesOfType(string)` - returns a table of all modules of a certain type in the network, will return empty if none of the type are in the network or type does not exist
