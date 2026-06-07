@@ -15,11 +15,14 @@
 ## Module specific functions
 * Switch
     * `getState()` - returns true if the switch is on, false if otherwise
+    * `setState(bool)` - sets the state of the switch to the given value
 * Control Lever
     * `getValue()` - returns a value between 0-15 of the lever signal
+    * `setValue(number)` - sets the lever value to the given value
 * Knob
     * `getAngle()` - returns the angle of the knob between 0-360
     * `getValue()` - returns a value between 0-15 of the mapped angle of the knob
+    * `setAngle(number)` - sets the angle of the knob to the given value
 * Indicator Bulb
     * `getState()` - returns true if the bulb is on, false if otherwise
     * `getColor()` - returns a serialized string of the current bulb color
