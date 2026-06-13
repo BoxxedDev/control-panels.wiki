@@ -10,7 +10,7 @@
     }
 
     dependencies {
-        implementation("maven.modrinth:dashpanels:1.0+neoforge1.21.1")
+        implementation("maven.modrinth:dashpanels:1.1+neoforge1.21.1")
     }
 ```
 ---
